@@ -42,7 +42,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px;flex:none}
   <div class="w">
     <a class="brand" href="#top"><img src="mark.png" alt="">LSIT 2027</a>
     <div class="links">
-      <a href="#about">About</a><a href="#programme">Programme</a><a href="#history">History</a><a href="#venue">Venue</a><a href="#hotels">Hotels</a>
+      <a href="#about">About</a><a href="#programme">Programme</a><a href="#posters">Posters</a><a href="#history">History</a><a href="#venue">Venue</a><a href="#hotels">Hotels</a>
     </div>
     <a class="btn" href="https://www.eventbrite.co.uk/e/london-symposium-on-information-theory-lsit-2027-tickets-2003768098322?aff=oddtdtcreator">Register free</a>
   </div>
@@ -144,6 +144,30 @@ details p{font-size:15.5px;margin:8px 0 0;max-width:72ch}
     <div class="day" id="d1" role="tabpanel" aria-labelledby="t1"></div>
     <div class="day" id="d2" role="tabpanel" aria-labelledby="t2" hidden></div>
     <p class="note">The programme can change. Speakers and titles marked "to be announced" will be added when confirmed.</p>
+  </div>
+</section>
+
+<style>
+.post{background:var(--bg)}
+.post .w{max-width:900px}
+.post p{margin:0 0 16px;max-width:60ch}
+.post .lead{font-size:20px}
+.post ul{margin:0 0 22px;padding-left:20px}.post li{margin-bottom:6px}
+</style>
+<section class="post" id="posters">
+  <div class="w">
+    <div>
+      <h2>Call for posters</h2>
+      <p class="lead">We solicit poster contributions, to be presented on either day.</p>
+      <p>Each day ends with a poster session from 17:10 to 18:00. Students and researchers are welcome to present work in any area that the symposium covers.</p>
+      <ul>
+        <li>Send your name, affiliation, poster title and abstract.</li>
+        <li>The abstract has the same length as an abstract in an IEEE journal: 150–250 words, one paragraph, with no references.</li>
+        <li>The organisers will confirm the presentation day.</li>
+        <li>The button opens the submission form in a new page.</li>
+      </ul>
+      <a class="btn" id="open" href="https://docs.google.com/forms/d/e/1FAIpQLSdJTeVROv6fNO_P-6ZUmcBgBdfywsrSluLNI35TZd9rBZlS_A/viewform" target="_blank" rel="noopener">Submit a poster</a>
+    </div>
   </div>
 </section>
 
@@ -313,11 +337,11 @@ const day1=[
  ['s','Session 2','Organiser: Miguel Rodrigues'],
  ['14:10–15:00','Keynote','Yaniv Romano','Technion',T],
  ['15:00–15:20','b','Coffee break'],
- ['15:20–15:50','Talk','Marco Modelli','Institute of Science and Technology Austria',T],
+ ['15:20–15:50','Talk','Marco Mondelli','Institute of Science and Technology Austria',T],
  ['15:50–16:10','b','Break'],
- ['16:10–16:40','Talk','Inaki Esnaola','University of Sheffield',T],
+ ['16:10–16:40','Talk','Iñaki Esnaola','University of Sheffield',T],
  ['16:40–17:10','Talk',S,'',T],
- ['17:10–18:00','Posters','Poster session','','See the poster programme']
+ ['17:10–18:00','Posters','Poster session','','Call for posters: see below']
 ];
 const day2=[
  ['s','Session 3','Organiser: Albert Guillén i Fàbregas'],
@@ -336,7 +360,7 @@ const day2=[
  ['15:50–16:10','b','Break'],
  ['16:10–16:40','Talk','Stefano Pirandola','University of York',T],
  ['16:40–17:10','Talk','Ivana Nikoloska','Eindhoven University of Technology',T],
- ['17:10–18:00','Posters','Poster session','','']
+ ['17:10–18:00','Posters','Poster session','','Call for posters: see below']
 ];
 const row=r=>{
  if(r[0]==='s')return `<div class="sess"><b>${esc(r[1])}</b><span>${esc(r[2])}</span></div>`;
